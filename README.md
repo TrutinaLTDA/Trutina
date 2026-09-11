@@ -25,6 +25,7 @@ Dependências e versões do scaffold Sites foram preservadas.
 - As interfaces são representações ilustrativas com dados fictícios, sinalizadas na página.
 - Os dois produtos permanecem identificados como em desenvolvimento.
 - A imagem editorial `public/assets/equilibrio.webp` foi criada com IA para esta apresentação.
+- O original PNG e o prompt de criação estão em `design/source/`, preservados para futuras edições.
 - Nenhum contato, cliente, depoimento, resultado comercial ou integração homologada foi inventado.
 
 ## Verificação
