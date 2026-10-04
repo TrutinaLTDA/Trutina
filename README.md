@@ -17,6 +17,8 @@ Raiz exclusiva: `C:\Trutina\site`. Este é o site institucional da Trutina. Apru
 - `npm run dev` para prévia local.
 - `npm run build` para exportação estática em `dist/client`.
 - `npx tsc --noEmit` para verificação de tipos.
+- `npm run lint` para o lint com oxlint (ainda fora do CI bloqueante; ver abaixo).
+- `npm run format` para formatar os fontes com oxfmt (reescreve os arquivos).
 - Publicação via Sites usando o projeto já registrado em `.openai/hosting.json`.
 
 O adaptador `scripts/windows-cli-exit.mjs` permite que as conexões da pré-renderização
