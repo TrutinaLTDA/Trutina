@@ -1,11 +1,11 @@
 # Trutina — apresentação institucional
 
-Front-end responsivo em português, apresentando exclusivamente Aprumo e Pretor.
+Front-end responsivo em português, apresentando a Trutina e o Pretor.
 Sem backend, autenticação, formulários, analytics ou acesso aos dados dos apps.
 
 ## Leitura e fronteira
 
-Raiz exclusiva: `C:\Trutina\site`. Este é o site institucional da Trutina. Aprumo e Pretor aparecem como conteúdo de apresentação; seus códigos, dados e ambientes são projetos separados.
+Raiz exclusiva: `C:\Trutina\site`. Este é o site institucional da Trutina. O Pretor aparece como conteúdo de apresentação; seu código, dados e ambientes são um projeto separado.
 
 1. [AGENTS.md](AGENTS.md): instruções aplicáveis.
 2. [Mapa do site](docs/CODEBASE_MAP.md): entradas, dependências e arquivos por tarefa.
@@ -17,7 +17,7 @@ Raiz exclusiva: `C:\Trutina\site`. Este é o site institucional da Trutina. Apru
 - `npm run dev` para prévia local.
 - `npm run build` para exportação estática em `dist/client`.
 - `npx tsc --noEmit` para verificação de tipos.
-- Publicação via Sites usando o projeto já registrado em `.openai/hosting.json`.
+- Publicação em www.trutina.com.br pelo GitHub Pages, via workflow `.github/workflows/pages.yml`.
 
 O adaptador `scripts/windows-cli-exit.mjs` permite que as conexões da pré-renderização
 terminem antes da saída forçada do Vinext no Windows/Node 24. Códigos de falha são preservados.
@@ -26,12 +26,10 @@ Dependências e versões do scaffold Sites foram preservadas.
 ## Conteúdo e identidade
 
 - Marca Trutina: SVGs oficiais da release 1.1.0 em `ID_Visual/Trutina_Identidade_Visual_Oficial_07-09`.
-- Aprumo: ícone oficial Prumo Clássico e direção Papel & Vinho. Fonte das capacidades:
-  `Aprumo/docs/AUDITORIA_APP_2026-09-06.md` e `AUDITORIA_DEFENSIVA_2026-09-08.md`.
 - Pretor: ícone oficial Coluna Romana. Fonte: `Pretor/README.md`,
   `Pretor/docs/CRIVO-INTEGRAL-2026-09-08.md` e ADR 0018.
-- As interfaces são representações ilustrativas com dados fictícios, sinalizadas na página.
-- Os dois produtos permanecem identificados como em desenvolvimento.
+- A interface é uma representação ilustrativa com dados fictícios, sinalizada na página.
+- O produto permanece identificado como em desenvolvimento.
 - A imagem editorial `public/assets/equilibrio.webp` foi criada com IA para esta apresentação.
 - O original PNG e o prompt de criação estão em `design/source/`, preservados para futuras edições.
 - Nenhum contato, cliente, depoimento, resultado comercial ou integração homologada foi inventado.
