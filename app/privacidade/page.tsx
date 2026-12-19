@@ -1,0 +1,57 @@
+import type { Metadata } from 'next';
+import { COMPANY, LegalPage } from '../_legal/legal-page';
+
+export const metadata: Metadata = { title: 'Política de Privacidade — Trutina', description: 'Como a Trutina trata dados pessoais, inclusive no atendimento pelo WhatsApp.' };
+
+export default function Privacidade() {
+  return <LegalPage eyebrow="DOCUMENTOS LEGAIS" title="Política de Privacidade">
+    <section><h2>1. Quem somos</h2>
+      <p>Esta política explica como a Trutina trata dados pessoais. A Trutina é o nome comercial de <strong>{COMPANY.legalName}</strong>, inscrita no CNPJ sob o nº <strong>{COMPANY.cnpj}</strong>, que atua como controladora dos dados aqui descritos, nos termos da Lei nº 13.709/2018 (Lei Geral de Proteção de Dados, LGPD).</p>
+      <p>Contato para assuntos de privacidade e com o encarregado pelo tratamento de dados: <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a>.</p>
+    </section>
+    <section><h2>2. A que se aplica</h2>
+      <p>Esta política vale para este site e para as ferramentas da Trutina, inclusive a nossa plataforma de atendimento que se integra à Plataforma do WhatsApp Business (WhatsApp Cloud API), da Meta, para conversar com clientes pelo WhatsApp.</p>
+    </section>
+    <section><h2>3. Dados que tratamos</h2>
+      <ul>
+        <li><strong>Site:</strong> este site não usa formulários, cookies de rastreamento nem ferramentas de analytics. O provedor de hospedagem pode registrar dados técnicos de acesso, como endereço IP e navegador, para segurança e funcionamento.</li>
+        <li><strong>Atendimento pelo WhatsApp:</strong> quando você conversa com a Trutina pelo WhatsApp, tratamos seu número de telefone, o nome do seu perfil, o conteúdo das mensagens e arquivos que você enviar (textos, imagens, áudios, documentos), a data e o horário das mensagens e os status de entrega e leitura informados pelo WhatsApp.</li>
+        <li><strong>Informações de pedidos:</strong> dados que você nos fornecer para negociar ou concluir uma compra, como nome, endereço de entrega e produtos de interesse.</li>
+        <li><strong>Contas empresariais conectadas:</strong> quando uma empresa conecta sua conta do WhatsApp Business às nossas ferramentas pelo login da Meta, recebemos os identificadores da conta e do número de telefone e as permissões concedidas, apenas para operar o serviço para essa empresa.</li>
+      </ul>
+    </section>
+    <section><h2>4. Para que usamos os dados</h2>
+      <ul>
+        <li>Responder às suas mensagens, tirar dúvidas e prestar atendimento.</li>
+        <li>Negociar, registrar e acompanhar pedidos, entregas e pagamentos.</li>
+        <li>Manter o histórico das conversas para dar continuidade ao atendimento.</li>
+        <li>Enviar mensagens que você solicitou ou autorizou, respeitando as regras do WhatsApp.</li>
+        <li>Garantir a segurança, prevenir fraudes e cumprir obrigações legais.</li>
+      </ul>
+      <p>As bases legais são a execução de contrato e de procedimentos preliminares a pedido do titular, o legítimo interesse em prestar um bom atendimento, o cumprimento de obrigação legal e, quando exigido, o seu consentimento (art. 7º da LGPD).</p>
+    </section>
+    <section><h2>5. Atendimento com apoio de inteligência artificial</h2>
+      <p>Parte das respostas no WhatsApp pode ser preparada ou enviada automaticamente por um assistente de inteligência artificial, que segue regras definidas pela Trutina (por exemplo, preços e limites de desconto). Para isso, o conteúdo da conversa necessário à resposta é processado por provedores de IA contratados. Você pode pedir a qualquer momento para falar com uma pessoa.</p>
+    </section>
+    <section><h2>6. Com quem compartilhamos</h2>
+      <ul>
+        <li><strong>Meta Platforms (WhatsApp):</strong> as mensagens trafegam pela Plataforma do WhatsApp Business, sujeita às políticas da Meta e do WhatsApp.</li>
+        <li><strong>Provedores de infraestrutura e de inteligência artificial:</strong> serviços de hospedagem, banco de dados e IA que processam dados em nosso nome, apenas para as finalidades acima.</li>
+        <li><strong>Autoridades:</strong> quando houver obrigação legal ou ordem judicial.</li>
+      </ul>
+      <p>Não vendemos dados pessoais. Alguns provedores podem estar fora do Brasil; nesses casos, a transferência internacional segue as hipóteses previstas na LGPD.</p>
+    </section>
+    <section><h2>7. Por quanto tempo guardamos</h2>
+      <p>Guardamos os dados enquanto forem necessários ao atendimento e ao relacionamento comercial, e pelo prazo exigido por obrigações legais e fiscais. Depois disso, os dados são excluídos ou anonimizados.</p>
+    </section>
+    <section><h2>8. Seus direitos</h2>
+      <p>Você pode pedir confirmação do tratamento, acesso, correção, anonimização, portabilidade, informações sobre compartilhamento, revogação do consentimento e exclusão dos seus dados (art. 18 da LGPD). Para isso, escreva para <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a>. Veja também a página <a href="/exclusao-de-dados">Exclusão de dados</a>. Você também pode apresentar reclamação à Autoridade Nacional de Proteção de Dados (ANPD).</p>
+    </section>
+    <section><h2>9. Segurança</h2>
+      <p>Adotamos medidas técnicas e administrativas para proteger os dados, como controle de acesso, conexões criptografadas e registro de operações. Nenhum sistema é totalmente imune a incidentes; se ocorrer um incidente relevante, comunicaremos os titulares e a ANPD conforme a lei.</p>
+    </section>
+    <section><h2>10. Alterações</h2>
+      <p>Podemos atualizar esta política. A data da última atualização fica no topo desta página.</p>
+    </section>
+  </LegalPage>;
+}

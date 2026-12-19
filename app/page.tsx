@@ -1,5 +1,6 @@
 import { ArrowDown, ArrowUpRight } from 'lucide-react';
 import { ProductShowcase } from './product-showcase';
+import { COMPANY } from './_legal/legal-page';
 
 export default function Home() {
   return <>
@@ -31,6 +32,6 @@ export default function Home() {
     </section>
     <section id="essencia" className="essence frame section-space" aria-labelledby="essence-title"><div className="essence-intro"><p className="eyebrow">02 / A TRUTINA</p><h2 id="essence-title">O cuidado<br />está <em>na base.</em></h2></div><div className="essence-body"><p className="essence-lead">Acreditamos que um bom software começa entendendo o trabalho de quem o usa.</p><p>Por isso, cada produto da Trutina tem uma vocação própria. O Aprumo olha para o cotidiano de quem empreende. O Pretor, para quem cuida do suporte. Duas frentes unidas pelo mesmo compromisso com clareza e organização.</p><div className="principles"><div><span>01</span><h3>Clareza</h3><p>Enxergar o que precisa de atenção.</p></div><div><span>02</span><h3>Ordem</h3><p>Dar um lugar a cada parte do trabalho.</p></div><div><span>03</span><h3>Direção</h3><p>Entender o próximo passo.</p></div></div></div></section>
     <section className="closing" aria-labelledby="closing-title"><div className="frame"><p className="eyebrow">DIFERENTES ROTINAS. UM MESMO PROPÓSITO.</p><h2 id="closing-title">Mais espaço para<br /><em>o que faz sentido.</em></h2><a className="button button-sand" href="#produtos">Encontre o seu produto <ArrowUpRight size={19} aria-hidden="true" /></a><div className="closing-signature"><span>APRUMO</span><span aria-hidden="true">/</span><span>PRETOR</span></div></div></section></main>
-    <footer className="site-footer frame"><img src="/assets/trutina-color.svg" alt="Trutina" width="180" height="50" /><p>Clareza. Ordem. Direção.</p><a href="#inicio">Voltar ao início <ArrowUpRight size={16} aria-hidden="true" /></a><div className="footer-bottom"><span>© {new Date().getFullYear()} Trutina</span><span>Software com propósito.</span></div></footer>
+    <footer className="site-footer frame"><img src="/assets/trutina-color.svg" alt="Trutina" width="180" height="50" /><p>Clareza. Ordem. Direção.</p><a href="#inicio">Voltar ao início <ArrowUpRight size={16} aria-hidden="true" /></a><nav aria-label="Documentos legais" className="legal-links"><a href="/privacidade">Privacidade</a><a href="/termos">Termos de uso</a><a href="/exclusao-de-dados">Exclusão de dados</a></nav><div className="footer-bottom"><span>© {new Date().getFullYear()} Trutina · {COMPANY.legalName} · CNPJ {COMPANY.cnpj}</span><a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a></div></footer>
   </>;
 }
