@@ -21,7 +21,7 @@ flowchart LR
   build[Vinext e Vite] --> output[dist/client]
 ```
 
-Apresentação em React 19 e Vinext, com exportação estática configurada em `next.config.ts`. A página monta hero, produtos e conteúdo institucional; o componente cliente alterna Aprumo/Pretor por abas Base UI. Os exemplos de interface usam dados fictícios definidos no componente. Não há acesso aos sistemas dos produtos nas entradas examinadas.
+Apresentação em React 19 e Vinext, com exportação estática configurada em `next.config.ts`. A página monta hero, produtos e conteúdo institucional; o componente de produto apresenta o Pretor. Os exemplos de interface usam dados fictícios definidos no componente. Não há acesso aos sistemas dos produtos nas entradas examinadas.
 
 ## Onde atuar
 

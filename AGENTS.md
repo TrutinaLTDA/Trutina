@@ -13,7 +13,7 @@ Ordem permanente de Vitor, registrada em 11/09/2026: toda alteração realizada 
 - Cofre canônico: `C:\Trutina\Obsidian\Trutina` (nome no Obsidian: `Trutina`).
 - Antes de alterar o projeto, leia `C:\Trutina\Obsidian\Trutina\01 - Trutina\Política de atualização dos projetos.md`.
 - Ao concluir cada conjunto coerente de mudanças, inclusive código, documentos, configuração, design ou decisão adotada: atualize a ficha do projeto e crie uma nota `type: change` com data, organização, projeto, motivo, arquivos/fontes, verificações reais e pendências.
-- Atualize os links, índices, decisões e diagramas afetados. Use `90 - Modelos/Modelo de projeto.md` e `90 - Modelos/Modelo de alteração.md` do cofre. Crie apenas a estrutura necessária ao conteúdo; preserve a hierarquia Trutina → Aprumo, Athena, NBCASP e Pretor.
+- Atualize os links, índices, decisões e diagramas afetados. Use `90 - Modelos/Modelo de projeto.md` e `90 - Modelos/Modelo de alteração.md` do cofre. Crie apenas a estrutura necessária ao conteúdo; preserve a hierarquia de projetos da Trutina no cofre.
 - Releia os arquivos antes de salvar, preserve alterações de outras tarefas e não sobrescreva um registro histórico. Cada tarefa escreve um registro de alteração com nome exclusivo; o agente principal consolida registros de seus subagentes.
 - Mantenha documentação técnica e ativos mestres nos diretórios de origem; no Obsidian registre síntese e referências. Nunca copie senhas, tokens, `.env`, dados pessoais desnecessários ou arquivos de configuração de autenticação.
 - Só informe a documentação como atualizada depois de conferir os arquivos e links. Na entrega, indique a nota criada/atualizada; se houver limitação, registre a pendência de forma explícita.
