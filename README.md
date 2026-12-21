@@ -25,7 +25,10 @@ Dependências e versões do scaffold Sites foram preservadas.
 
 ## Conteúdo e identidade
 
-- Marca Trutina: SVGs oficiais da release 1.1.0 em `ID_Visual/Trutina_Identidade_Visual_Oficial_07-09`.
+- Marca Trutina: SVGs da versão 2.0.0 em `ID_Visual/Trutina_Identidade_Visual_Oficial_2.0.0`.
+  O site usa a assinatura horizontal reduzida: `trutina-color.svg` em fundo claro e `trutina-negative.svg` em fundo escuro.
+- Ícones: `public/favicon.ico` mostra só o Y até 20 px e o símbolo completo a partir de 24 px.
+  `public/apple-touch-icon.png` e `public/icon-192.png` atendem celulares.
 - Pretor: ícone oficial Coluna Romana. Fonte: `Pretor/README.md`,
   `Pretor/docs/CRIVO-INTEGRAL-2026-09-08.md` e ADR 0018.
 - A interface é uma representação ilustrativa com dados fictícios, sinalizada na página.

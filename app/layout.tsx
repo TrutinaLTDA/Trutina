@@ -3,7 +3,13 @@ import './globals.css';
 export const metadata: Metadata = {
   title: 'Trutina — Clareza para o que importa',
   description: 'Conheça a Trutina e o Pretor, para a operação de suporte. Gestão em equilíbrio.',
-  icons: { icon: '/favicon.svg' },
+  icons: {
+    icon: [
+      { url: '/favicon.ico', sizes: '16x16 20x20 24x24 32x32 48x48 64x64', type: 'image/x-icon' },
+      { url: '/icon-192.png', sizes: '192x192', type: 'image/png' },
+    ],
+    apple: [{ url: '/apple-touch-icon.png', sizes: '180x180', type: 'image/png' }],
+  },
   openGraph: { title: 'Trutina — Clareza para o que importa', description: 'Clareza para o que importa. Conheça a Trutina e o Pretor.', locale: 'pt_BR', type: 'website' },
 };
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
