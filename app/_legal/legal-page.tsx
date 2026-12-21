@@ -10,7 +10,7 @@ export const COMPANY = {
 
 export function LegalFooter() {
   return <footer className="site-footer frame">
-    <img src="/assets/trutina-color.svg" alt="Trutina" width="180" height="50" />
+    <img src="/assets/trutina-color.svg" alt="Trutina" width="184" height="56" />
     <nav aria-label="Documentos legais" className="legal-links"><a href="/privacidade">Privacidade</a><a href="/termos">Termos de uso</a><a href="/exclusao-de-dados">Exclusão de dados</a></nav>
     <div className="footer-bottom"><span>© {new Date().getFullYear()} Trutina · {COMPANY.legalName} · CNPJ {COMPANY.cnpj}</span><a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a></div>
   </footer>;
@@ -21,7 +21,7 @@ export function LegalPage({ eyebrow, title, children }: { eyebrow: string; title
     <a href="#conteudo" className="skip-link">Pular para o conteúdo</a>
     <div className="opening">
       <header className="site-header frame">
-        <a href="/" aria-label="Trutina, início" className="brand-link"><img src="/assets/trutina-white.svg" alt="Trutina" width="180" height="50" /></a>
+        <a href="/" aria-label="Trutina, início" className="brand-link"><img src="/assets/trutina-negative.svg" alt="Trutina" width="184" height="56" /></a>
         <a className="header-link" href="/">Voltar ao site <ArrowUpRight size={17} aria-hidden="true" /></a>
       </header>
     </div>
