@@ -16,7 +16,7 @@ export function LegalFooter() {
   </footer>;
 }
 
-export function LegalPage({ eyebrow, title, children }: { eyebrow: string; title: string; children: React.ReactNode }) {
+export function LegalPage({ eyebrow, title, updated = COMPANY.updated, children }: { eyebrow: string; title: string; updated?: string; children: React.ReactNode }) {
   return <>
     <a href="#conteudo" className="skip-link">Pular para o conteúdo</a>
     <div className="opening">
@@ -28,7 +28,7 @@ export function LegalPage({ eyebrow, title, children }: { eyebrow: string; title
     <main id="conteudo" className="legal frame">
       <p className="eyebrow">{eyebrow}</p>
       <h1>{title}</h1>
-      <p className="legal-updated">Última atualização: {COMPANY.updated}</p>
+      <p className="legal-updated">Última atualização: {updated}</p>
       {children}
     </main>
     <LegalFooter />
