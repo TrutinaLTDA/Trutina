@@ -4,8 +4,8 @@ export const COMPANY = {
   brand: 'Trutina',
   legalName: '67.618.250 VITOR VINICIUS PORTO',
   cnpj: '67.618.250/0001-60',
-  email: 'ti@trutina.com.br',
-  updated: '19 de dezembro de 2026',
+  email: 'contato@trutina.com.br',
+  updated: '23 de dezembro de 2026',
 };
 
 export function LegalFooter() {

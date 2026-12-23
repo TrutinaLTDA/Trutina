@@ -1,11 +1,11 @@
 # Trutina — apresentação institucional
 
-Front-end responsivo em português, apresentando a Trutina e o Pretor.
+Front-end responsivo em português, apresentando a Trutina, o Colloquens e o Pretor.
 Sem backend, autenticação, formulários, analytics ou acesso aos dados dos apps.
 
 ## Leitura e fronteira
 
-Raiz exclusiva: `C:\Trutina\site`. Este é o site institucional da Trutina. O Pretor aparece como conteúdo de apresentação; seu código, dados e ambientes são um projeto separado.
+Raiz exclusiva: `C:\Trutina\site`. Este é o site institucional da Trutina. O Colloquens e o Pretor aparecem como conteúdo de apresentação. O código, os dados e os ambientes deles são projetos separados.
 
 1. [AGENTS.md](AGENTS.md): instruções aplicáveis.
 2. [Mapa do site](docs/CODEBASE_MAP.md): entradas, dependências e arquivos por tarefa.
@@ -29,12 +29,16 @@ Dependências e versões do scaffold Sites foram preservadas.
   O site usa a assinatura horizontal reduzida: `trutina-color.svg` em fundo claro e `trutina-negative.svg` em fundo escuro.
 - Ícones: `public/favicon.ico` mostra só o Y até 20 px e o símbolo completo a partir de 24 px.
   `public/apple-touch-icon.png` e `public/icon-192.png` atendem celulares.
+- Colloquens: `colloquens-logo-negative.svg` é o logo oficial para fundo escuro, sem alteração.
+  `colloquens.svg` é o ícone oficial em vetor, com as mesmas formas do logo. A fonte dos dois é o repositório do produto.
+- Os textos do Colloquens só citam funções que o produto já tem.
 - Pretor: ícone oficial Coluna Romana. Fonte: `Pretor/README.md`,
   `Pretor/docs/CRIVO-INTEGRAL-2026-09-08.md` e ADR 0018.
-- A interface é uma representação ilustrativa com dados fictícios, sinalizada na página.
-- O produto permanece identificado como em desenvolvimento.
+- As interfaces são representações ilustrativas com dados fictícios, sinalizadas na página.
+- Os produtos permanecem identificados como em desenvolvimento.
 - A imagem editorial `public/assets/equilibrio.webp` foi criada com IA para esta apresentação.
 - O original PNG e o prompt de criação estão em `design/source/`, preservados para futuras edições.
+- E-mail do site: `contato@trutina.com.br`, definido só em `app/_legal/legal-page.tsx`.
 - Nenhum contato, cliente, depoimento, resultado comercial ou integração homologada foi inventado.
 
 ## Verificação da implementação anterior
