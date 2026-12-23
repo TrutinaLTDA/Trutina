@@ -4,7 +4,7 @@ import { COMPANY, LegalPage } from '../_legal/legal-page';
 export const metadata: Metadata = { title: 'Política de Privacidade — Trutina', description: 'Como a Trutina trata dados pessoais, inclusive no atendimento pelo WhatsApp.' };
 
 export default function Privacidade() {
-  return <LegalPage eyebrow="DOCUMENTOS LEGAIS" title="Política de Privacidade">
+  return <LegalPage eyebrow="DOCUMENTOS LEGAIS" title="Política de Privacidade" updated="23 de dezembro de 2026">
     <section><h2>1. Quem somos</h2>
       <p>Esta política explica como a Trutina trata dados pessoais. A Trutina é o nome comercial de <strong>{COMPANY.legalName}</strong>, inscrita no CNPJ sob o nº <strong>{COMPANY.cnpj}</strong>, que atua como controladora dos dados aqui descritos, nos termos da Lei nº 13.709/2018 (Lei Geral de Proteção de Dados, LGPD).</p>
       <p>Contato para assuntos de privacidade e com o encarregado pelo tratamento de dados: <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a>.</p>
@@ -31,7 +31,7 @@ export default function Privacidade() {
       <p>As bases legais são a execução de contrato e de procedimentos preliminares a pedido do titular, o legítimo interesse em prestar um bom atendimento, o cumprimento de obrigação legal e, quando exigido, o seu consentimento (art. 7º da LGPD).</p>
     </section>
     <section><h2>5. Atendimento com apoio de inteligência artificial</h2>
-      <p>Parte das respostas no WhatsApp pode ser preparada ou enviada automaticamente por um assistente de inteligência artificial, que segue regras definidas pela Trutina (por exemplo, preços e limites de desconto). Para isso, o conteúdo da conversa necessário à resposta é processado por provedores de IA contratados. Você pode pedir a qualquer momento para falar com uma pessoa.</p>
+      <p>Parte das respostas no WhatsApp pode ser preparada ou enviada automaticamente por um assistente de inteligência artificial, que segue regras definidas pela Trutina (por exemplo, preços e limites de desconto). Para isso, enviamos à Anthropic, fornecedora do modelo Claude, o conteúdo da conversa necessário à resposta, com processamento nos Estados Unidos. Os áudios são transformados em texto em nosso próprio computador, e só o texto pode ser enviado. As fotos podem ser enviadas para reconhecer o produto, sem o seu nome e sem o seu telefone. Para confirmar um produto, podemos pesquisar na internet só o nome e a marca dele. Evite enviar fotos de documentos ou de outras pessoas. Você pode pedir a qualquer momento para falar com uma pessoa.</p>
     </section>
     <section><h2>6. Com quem compartilhamos</h2>
       <ul>
